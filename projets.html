@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes projets | Farah Ketata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="barre"><a class="logo" href="index.html">Farah Ketata</a>
+<nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="projets.html" aria-current="page">Projets</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="contact.html">Contact</a></li><li class="plus" id="plus"><button type="button" class="plus-btn" onclick="ouvrirPlus()" aria-haspopup="true">Plus ▾</button><ul class="sous"><li><a href="stages.html">Stages</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="evenements.html">Événements</a></li><li><a href="matieres.html">Matières</a></li><li><a href="passions.html">Passions</a></li><li><a href="cv.html">CV</a></li><li><a href="iit.html">IIT</a></li></ul></li></ul></nav>
+<button type="button" class="theme" onclick="changerTheme()" aria-label="Changer de thème">🌓</button>
+<button type="button" class="menu-btn" onclick="ouvrirMenu()" aria-label="Ouvrir le menu">☰</button></div>
+<div class="progress" id="progress"></div>
+</header>
+<main>
+<h1>Mes projets</h1>
+<article class="pfe"><div class="visuel grand"><span>PFE</span></div><div><span class="badge">Projet de stage</span><h3>PFE : gestion des produits non conformes</h3><p>Réalisé pendant mon stage de 3 mois chez SCPC Comptoir Hammami, à Sfax.</p><ul class="puces"><li>Site web</li><li>Chatbot</li><li>Application mobile</li></ul><button type="button" class="bouton petit" data-titre="PFE chez SCPC Comptoir Hammami" data-texte="Objectif : faciliter la gestion des produits non conformes de l’entreprise. Stage réalisé au sein du département Systèmes d’information. Réalisations : Un site web, Un chatbot, Une application mobile." onclick="detail(this)">Découvrir le projet</button></div></article><h3>Projets académiques</h3><div class="grille">
+<article><div class="visuel"><span>Dés</span></div><h3>Jeu de dés</h3><p>Un jeu de dés avec une interface graphique.</p><ul class="puces"><li>Projet académique</li></ul><button type="button" class="bouton petit" data-titre="Jeu de dés" data-texte="Projet académique : un jeu de dés doté d’une interface graphique." onclick="detail(this)">Voir les détails</button></article>
+<article><div class="visuel"><span>Suivi</span></div><h3>Plateforme de suivi des PFE</h3><p>Affectation des encadrants et suivi des projets.</p><ul class="puces"><li>Projet académique</li></ul><button type="button" class="bouton petit" data-titre="Plateforme de suivi des PFE" data-texte="Projet académique : une application qui met en place le déroulement des PFE d’une école." onclick="detail(this)">Voir les détails</button></article>
+<article><div class="visuel"><span>Py</span></div><h3>Gestion de transactions</h3><p>Transactions enregistrées dans un fichier.</p><ul class="puces"><li>Projet académique</li><li>Python</li></ul><button type="button" class="bouton petit" data-titre="Gestion de transactions" data-texte="Projet académique en Python : lecture de transactions dans un fichier et gestion des exceptions." onclick="detail(this)">Voir les détails</button></article>
+</div>
+</main>
+<footer><p>Farah Ketata, 2026</p></footer>
+<button type="button" id="haut" onclick="window.scrollTo(0,0)" aria-label="Retour en haut">↑</button>
+<a class="fleche gauche" href="competences.html" title="Page précédente : Compétences" aria-label="Page précédente">←</a><a class="fleche droite" href="quiz.html" title="Page suivante : Quiz" aria-label="Page suivante">→</a><div id="fenetre" onclick="fermer()"><div class="boite"><button type="button" class="bouton petit">✕ Fermer</button><img id="grande-image" alt=""><h3 id="titre-fenetre"></h3><p id="texte-fenetre"></p></div></div>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Passions et qualités | Farah Ketata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="barre"><a class="logo" href="index.html">Farah Ketata</a>
+<nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="projets.html">Projets</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="contact.html">Contact</a></li><li class="plus" id="plus"><button type="button" class="plus-btn actif" onclick="ouvrirPlus()" aria-haspopup="true">Plus ▾</button><ul class="sous"><li><a href="stages.html">Stages</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="evenements.html">Événements</a></li><li><a href="matieres.html">Matières</a></li><li><a href="passions.html" aria-current="page">Passions</a></li><li><a href="cv.html">CV</a></li><li><a href="iit.html">IIT</a></li></ul></li></ul></nav>
+<button type="button" class="theme" onclick="changerTheme()" aria-label="Changer de thème">🌓</button>
+<button type="button" class="menu-btn" onclick="ouvrirMenu()" aria-label="Ouvrir le menu">☰</button></div>
+<div class="progress" id="progress"></div>
+</header>
+<main>
+<h1>Passions et qualités</h1>
+<div class="grille colonnes">
+<article><h3>🍰 Cuisine</h3><p>J’aime préparer des plats et des pâtisseries maison.</p><img class="zoom" onclick="agrandir(this)" src="images/cuisine.jpg" alt="Petits pains garnis faits maison avec des frites"></article>
+<article><h3>🎨 Dessin</h3><p>Le dessin est pour moi un moment de calme et de créativité.</p></article>
+<article><h3>📖 Lecture</h3><p>J’aime lire et découvrir de nouveaux livres.</p><img class="zoom" onclick="agrandir(this)" src="images/livre.jpg" alt="Un livre posé sur un lit"></article>
+<article><h3>🎻 Musique</h3><p>J’ai joué du violon et je chante dans une chorale. Nous avons donné un spectacle dans un théâtre municipal.</p><img class="zoom" onclick="agrandir(this)" src="images/violon.jpg" alt="Farah jouant du violon"></article>
+<article><h3>📷 Photographie</h3><p>J’aime prendre des photos de ce qui m’entoure, comme les animaux et la nature.</p><img class="zoom" onclick="agrandir(this)" src="images/photographie.jpg" alt="Un chat dans un arbre"></article>
+<article><h3>🥋 Karaté</h3><p>Diplômes de karaté : 5e kyu, puis 4e kyu.</p><img class="zoom" onclick="agrandir(this)" src="images/karate5.jpg" alt="Diplôme de karaté, 5e kyu"><img class="zoom" onclick="agrandir(this)" src="images/karate4.jpg" alt="Diplôme de karaté, 4e kyu"></article>
+<article><h3>🌟 Mes qualités</h3><ul class="puces"><li>Patiente</li><li>Sérieuse</li><li>Empathique</li><li>Bienveillante</li></ul></article>
+</div>
+</main>
+<footer><p>Farah Ketata, 2026</p></footer>
+<button type="button" id="haut" onclick="window.scrollTo(0,0)" aria-label="Retour en haut">↑</button>
+<a class="fleche gauche" href="matieres.html" title="Page précédente : Matières" aria-label="Page précédente">←</a><a class="fleche droite" href="cv.html" title="Page suivante : CV" aria-label="Page suivante">→</a><div id="fenetre" onclick="fermer()"><div class="boite"><button type="button" class="bouton petit">✕ Fermer</button><img id="grande-image" alt=""><h3 id="titre-fenetre"></h3><p id="texte-fenetre"></p></div></div>
+<script src="js/site.js"></script>
+</body>
+</html>

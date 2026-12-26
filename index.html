@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil | Farah Ketata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="barre"><a class="logo" href="index.html">Farah Ketata</a>
+<nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="projets.html">Projets</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="contact.html">Contact</a></li><li class="plus" id="plus"><button type="button" class="plus-btn" onclick="ouvrirPlus()" aria-haspopup="true">Plus ▾</button><ul class="sous"><li><a href="stages.html">Stages</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="evenements.html">Événements</a></li><li><a href="matieres.html">Matières</a></li><li><a href="passions.html">Passions</a></li><li><a href="cv.html">CV</a></li><li><a href="iit.html">IIT</a></li></ul></li></ul></nav>
+<button type="button" class="theme" onclick="changerTheme()" aria-label="Changer de thème">🌓</button>
+<button type="button" class="menu-btn" onclick="ouvrirMenu()" aria-label="Ouvrir le menu">☰</button></div>
+<div class="progress" id="progress"></div>
+</header>
+<main>
+<section class="hero">
+<div class="hero-texte">
+<p class="eyebrow">Portfolio · Étudiante ingénieure</p>
+<h1>Je suis <span class="degrade">Farah Ketata</span></h1>
+<p class="mots">Passionnée par <span id="mots" data-mots="le développement web|les applications mobiles|les chatbots|le Deep Learning">le développement web</span></p>
+<p class="intro">Diplômée en informatique de gestion (E-Business), je poursuis mes études en cycle ingénieur à l’IIT.</p>
+<a class="bouton" href="parcours.html">Découvrir mon parcours</a>
+<a class="bouton clair" href="contact.html">Me contacter</a>
+</div>
+<div class="portrait-zone">
+<div class="halo"></div>
+<figure class="portrait"><span class="mono">FK</span></figure>
+<span class="flottant f1">🎓 IIT</span><span class="flottant f2">💼 PFE</span><span class="flottant f3">💻 Web</span>
+</div>
+</section>
+<section class="bloc" id="apropos"><h2>À propos de moi</h2><article class="texte"><p>Je m’appelle Farah Ketata et je vis à Sfax. J’ai passé un baccalauréat économie en 2023, puis une licence en informatique de gestion, spécialité E-Business, à l’ISAAS de Sfax, obtenue en 2026. Mon stage de fin d’études à SCPC Comptoir Hammami m’a permis de réaliser un site web avec chatbot et une application mobile. Je poursuis aujourd’hui mes études en cycle ingénieur à l’IIT.</p><p>Patiente, sérieuse et à l’écoute des autres, j’aime aussi la cuisine, le dessin, la lecture, la musique et la photographie.</p></article></section>
+<section class="faits"><div><span>📍</span><b>Sfax</b>Tunisie</div><div><span>🎓</span><b>Cycle ingénieur</b>IIT, 1ère année</div><div><span>🏅</span><b>Licence E-Business</b>ISAAS, 2026</div></section>
+<section class="bloc"><h2>Au-delà du code</h2><p class="intro">Cuisine, musique, lecture et photographie : ce qui m’inspire au quotidien.</p>
+<div class="mosaique"><a href="passions.html"><img data-fixe src="images/violon.jpg" alt="Farah jouant du violon"></a><a href="passions.html"><img data-fixe src="images/cuisine.jpg" alt="Cuisine maison"></a><a href="passions.html"><img data-fixe src="images/photographie.jpg" alt="Un chat dans un arbre"></a><a href="passions.html"><img data-fixe src="images/livre.jpg" alt="Un livre"></a></div></section>
+<section class="bloc"><h2>Explorer le portfolio</h2><div class="cartes"><a href="parcours.html"><span aria-hidden="true">🎓</span>Parcours</a><a href="competences.html"><span aria-hidden="true">💻</span>Compétences</a><a href="stages.html"><span aria-hidden="true">💼</span>Stages</a><a href="projets.html"><span aria-hidden="true">🚀</span>Projets</a><a href="evenements.html"><span aria-hidden="true">📅</span>Événements</a><a href="matieres.html"><span aria-hidden="true">📚</span>Matières</a><a href="passions.html"><span aria-hidden="true">💜</span>Passions</a><a href="quiz.html"><span aria-hidden="true">❓</span>Quiz</a><a href="contact.html"><span aria-hidden="true">✉️</span>Contact</a><a href="iit.html"><span aria-hidden="true">🏫</span>IIT</a><a href="certifications.html"><span aria-hidden="true">🏅</span>Certifications</a><a href="cv.html"><span aria-hidden="true">📄</span>Mon CV</a></div></section>
+</main>
+<footer><p>Farah Ketata, 2026</p></footer>
+<button type="button" id="haut" onclick="window.scrollTo(0,0)" aria-label="Retour en haut">↑</button>
+<a class="fleche droite" href="parcours.html" title="Page suivante : Parcours" aria-label="Page suivante">→</a><div id="fenetre" onclick="fermer()"><div class="boite"><button type="button" class="bouton petit">✕ Fermer</button><img id="grande-image" alt=""><h3 id="titre-fenetre"></h3><p id="texte-fenetre"></p></div></div>
+<script src="js/site.js"></script>
+</body>
+</html>

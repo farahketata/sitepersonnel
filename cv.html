@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon CV | Farah Ketata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="barre"><a class="logo" href="index.html">Farah Ketata</a>
+<nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="projets.html">Projets</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="contact.html">Contact</a></li><li class="plus" id="plus"><button type="button" class="plus-btn actif" onclick="ouvrirPlus()" aria-haspopup="true">Plus ▾</button><ul class="sous"><li><a href="stages.html">Stages</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="evenements.html">Événements</a></li><li><a href="matieres.html">Matières</a></li><li><a href="passions.html">Passions</a></li><li><a href="cv.html" aria-current="page">CV</a></li><li><a href="iit.html">IIT</a></li></ul></li></ul></nav>
+<button type="button" class="theme" onclick="changerTheme()" aria-label="Changer de thème">🌓</button>
+<button type="button" class="menu-btn" onclick="ouvrirMenu()" aria-label="Ouvrir le menu">☰</button></div>
+<div class="progress" id="progress"></div>
+</header>
+<main>
+<h1>Mon CV</h1>
+<div class="cv-page"><aside class="cv-lateral"><div class="avatar">FK</div><h3>Farah Ketata</h3><p>Élève ingénieure · Sfax</p><h4>Contact</h4><p>farahketata123@gmail.com</p><h4>Langages</h4><ul class="puces"><li>Java</li><li>C#</li><li>Python</li><li>C</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><h4>Frameworks</h4><ul class="puces"><li>Flutter</li><li>Symfony</li></ul></aside><div class="cv-main"><h3>Formation</h3><ul class="parcours-cv"><li><b>2026 –</b> Cycle ingénieur, IIT</li><li><b>2026</b> Licence E-Business, ISAAS Sfax</li><li><b>2023</b> Baccalauréat économie</li></ul><h3>Expérience</h3><ul class="parcours-cv"><li><b>2026</b> PFE, SCPC Comptoir Hammami (3 mois)</li></ul><h3>Certifications</h3><ul class="parcours-cv"><li>NVIDIA : Getting Started with Deep Learning</li><li>Anglais, British Council</li></ul><p>Le fichier CV n’est pas encore disponible en téléchargement.</p><button type="button" class="bouton" onclick="window.print()">Imprimer cette page / PDF</button></div></div>
+</main>
+<footer><p>Farah Ketata, 2026</p></footer>
+<button type="button" id="haut" onclick="window.scrollTo(0,0)" aria-label="Retour en haut">↑</button>
+<a class="fleche gauche" href="passions.html" title="Page précédente : Passions" aria-label="Page précédente">←</a><a class="fleche droite" href="iit.html" title="Page suivante : IIT" aria-label="Page suivante">→</a><div id="fenetre" onclick="fermer()"><div class="boite"><button type="button" class="bouton petit">✕ Fermer</button><img id="grande-image" alt=""><h3 id="titre-fenetre"></h3><p id="texte-fenetre"></p></div></div>
+<script src="js/site.js"></script>
+</body>
+</html>

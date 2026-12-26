@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Farah Ketata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="barre"><a class="logo" href="index.html">Farah Ketata</a>
+<nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="projets.html">Projets</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li class="plus" id="plus"><button type="button" class="plus-btn" onclick="ouvrirPlus()" aria-haspopup="true">Plus ▾</button><ul class="sous"><li><a href="stages.html">Stages</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="evenements.html">Événements</a></li><li><a href="matieres.html">Matières</a></li><li><a href="passions.html">Passions</a></li><li><a href="cv.html">CV</a></li><li><a href="iit.html">IIT</a></li></ul></li></ul></nav>
+<button type="button" class="theme" onclick="changerTheme()" aria-label="Changer de thème">🌓</button>
+<button type="button" class="menu-btn" onclick="ouvrirMenu()" aria-label="Ouvrir le menu">☰</button></div>
+<div class="progress" id="progress"></div>
+</header>
+<main>
+<h1>Contact</h1>
+<form id="contact" onsubmit="return verifier()" novalidate><label for="nom">Nom</label><input id="nom"><small class="erreur" id="erreur-nom"></small><label for="email">Adresse email</label><input id="email" type="email"><small class="erreur" id="erreur-email"></small><label for="sujet">Sujet</label><input id="sujet"><small class="erreur" id="erreur-sujet"></small><label for="msg">Message</label><textarea id="msg" rows="5"></textarea><small class="erreur" id="erreur-msg"></small><button type="submit" class="bouton">Préparer mon message</button><p id="confirmation"></p></form><script src="js/contact.js"></script>
+</main>
+<footer><p>Farah Ketata, 2026</p></footer>
+<button type="button" id="haut" onclick="window.scrollTo(0,0)" aria-label="Retour en haut">↑</button>
+<a class="fleche gauche" href="quiz.html" title="Page précédente : Quiz" aria-label="Page précédente">←</a><a class="fleche droite" href="stages.html" title="Page suivante : Stages" aria-label="Page suivante">→</a><div id="fenetre" onclick="fermer()"><div class="boite"><button type="button" class="bouton petit">✕ Fermer</button><img id="grande-image" alt=""><h3 id="titre-fenetre"></h3><p id="texte-fenetre"></p></div></div>
+<script src="js/site.js"></script>
+</body>
+</html>

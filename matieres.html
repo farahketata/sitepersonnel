@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matières étudiées | Farah Ketata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="barre"><a class="logo" href="index.html">Farah Ketata</a>
+<nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="projets.html">Projets</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="contact.html">Contact</a></li><li class="plus" id="plus"><button type="button" class="plus-btn actif" onclick="ouvrirPlus()" aria-haspopup="true">Plus ▾</button><ul class="sous"><li><a href="stages.html">Stages</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="evenements.html">Événements</a></li><li><a href="matieres.html" aria-current="page">Matières</a></li><li><a href="passions.html">Passions</a></li><li><a href="cv.html">CV</a></li><li><a href="iit.html">IIT</a></li></ul></li></ul></nav>
+<button type="button" class="theme" onclick="changerTheme()" aria-label="Changer de thème">🌓</button>
+<button type="button" class="menu-btn" onclick="ouvrirMenu()" aria-label="Ouvrir le menu">☰</button></div>
+<div class="progress" id="progress"></div>
+</header>
+<main>
+<h1>Matières étudiées</h1>
+<div class="grille"><section class="cat"><h3>💻 Programmation</h3><details><summary>C</summary><p>Notions de base, tableaux.</p></details><details><summary>Python</summary><p>Conteneurs, fonctions et générateurs, programmation fonctionnelle, fichiers et exceptions.</p></details><details><summary>Web</summary><p>HTML, CSS et JavaScript.</p></details><details><summary>Java</summary><p>Cours de programmation en Java.</p></details><details><summary>C#</summary><p>Cours de programmation en C#.</p></details></section><section class="cat"><h3>🗄️ Données et systèmes</h3><details><summary>Bases de données</summary><p>Modèle entité-association, modèle relationnel, SQL.</p></details><details><summary>Systèmes d’exploitation</summary><p>Processus, ordonnancement, interruptions.</p></details></section><section class="cat"><h3>🔢 Sciences</h3><details><summary>Probabilités et statistiques</summary><p>Calcul des probabilités.</p></details><details><summary>Mathématiques</summary><p>Fonctions eulériennes (Gamma et Bêta).</p></details><details><summary>Logique et numération</summary><p>Algèbre de Boole, circuits logiques, bases de numération, numérisation d’un signal.</p></details></section><section class="cat"><h3>🚀 Gestion</h3><details><summary>Entrepreneuriat</summary><p>Business Model Canvas et présentation d’un projet (pitch).</p></details></section></div>
+</main>
+<footer><p>Farah Ketata, 2026</p></footer>
+<button type="button" id="haut" onclick="window.scrollTo(0,0)" aria-label="Retour en haut">↑</button>
+<a class="fleche gauche" href="evenements.html" title="Page précédente : Événements" aria-label="Page précédente">←</a><a class="fleche droite" href="passions.html" title="Page suivante : Passions" aria-label="Page suivante">→</a><div id="fenetre" onclick="fermer()"><div class="boite"><button type="button" class="bouton petit">✕ Fermer</button><img id="grande-image" alt=""><h3 id="titre-fenetre"></h3><p id="texte-fenetre"></p></div></div>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stages et expériences | Farah Ketata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<div class="barre"><a class="logo" href="index.html">Farah Ketata</a>
+<nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html">Accueil</a></li><li><a href="parcours.html">Parcours</a></li><li><a href="competences.html">Compétences</a></li><li><a href="projets.html">Projets</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="contact.html">Contact</a></li><li class="plus" id="plus"><button type="button" class="plus-btn actif" onclick="ouvrirPlus()" aria-haspopup="true">Plus ▾</button><ul class="sous"><li><a href="stages.html" aria-current="page">Stages</a></li><li><a href="certifications.html">Certifications</a></li><li><a href="evenements.html">Événements</a></li><li><a href="matieres.html">Matières</a></li><li><a href="passions.html">Passions</a></li><li><a href="cv.html">CV</a></li><li><a href="iit.html">IIT</a></li></ul></li></ul></nav>
+<button type="button" class="theme" onclick="changerTheme()" aria-label="Changer de thème">🌓</button>
+<button type="button" class="menu-btn" onclick="ouvrirMenu()" aria-label="Ouvrir le menu">☰</button></div>
+<div class="progress" id="progress"></div>
+</header>
+<main>
+<h1>Stages et expériences</h1>
+<article class="large split"><div><span class="badge">Stage de fin d’études</span><h3>PFE chez SCPC Comptoir Hammami</h3><ul class="puces"><li>📍 Sfax</li><li>⏱️ 3 mois</li><li>🖥️ Systèmes d’information</li></ul><p>Objectif : faciliter la gestion des produits non conformes de l’entreprise.</p><h4>Réalisations</h4><ul><li>Un site web</li><li>Un chatbot</li><li>Une application mobile</li></ul><button type="button" class="bouton petit" data-titre="PFE chez SCPC Comptoir Hammami" data-texte="Réalisation d’un site web, d’un chatbot et d’une application mobile, au sein du département Systèmes d’information." onclick="detail(this)">Voir les détails</button></div><img class="zoom" onclick="agrandir(this)" src="images/attestation.jpg" alt="Attestation de stage chez Comptoir Hammami"></article>
+</main>
+<footer><p>Farah Ketata, 2026</p></footer>
+<button type="button" id="haut" onclick="window.scrollTo(0,0)" aria-label="Retour en haut">↑</button>
+<a class="fleche gauche" href="contact.html" title="Page précédente : Contact" aria-label="Page précédente">←</a><a class="fleche droite" href="certifications.html" title="Page suivante : Certifications" aria-label="Page suivante">→</a><div id="fenetre" onclick="fermer()"><div class="boite"><button type="button" class="bouton petit">✕ Fermer</button><img id="grande-image" alt=""><h3 id="titre-fenetre"></h3><p id="texte-fenetre"></p></div></div>
+<script src="js/site.js"></script>
+</body>
+</html>
